@@ -1,0 +1,16 @@
+Welcome to the selected-software.-2018. wiki!CVE-2018-3728 More information
+
+moderate severity
+Vulnerable versions: < 4.2.1
+Patched version: 4.2.1
+hoek node module before 5.0.3 or 4.2.1 suffers from a Modification of Assumed-Immutable Data (MAID) vulnerability via 'merge' and 'applyToDefaults' functions, which allows a malicious user to modify the prototype of "Object" via proto, causing the addition or modification of an existing property that will exist on all objects.CVE-2018-3728 More information
+
+moderate severity
+Vulnerable versions: < 4.2.1
+Patched version: 4.2.1
+hoek node module before 5.0.3 or 4.2.1 suffers from a Modification of Assumed-Immutable Data (MAID) vulnerability via 'merge' and 'applyToDefaults' functions, which allows a malicious user to modify the prototype of "Object" via proto, causing the addition or modification of an existing property that will exist on all objectsCVE-2018-3728 More information
+
+moderate severity
+Vulnerable versions: < 4.2.1
+Patched version: 4.2.1
+hoek node module before 5.0.3 or 4.2.1 suffers from a Modification of Assumed-Immutable Data (MAID) vulnerability via 'merge' and 'applyToDefaults' functions, which allows a malicious user to modify the prototype of "Object" via proto, causing the addition or modification of an existing property that will exist on all objects._hoek_
